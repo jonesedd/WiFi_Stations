@@ -1,13 +1,19 @@
 #EXTM3U
-#EXTINF:-1,True Oldies
-http://ais-sa5.cdnstream1.com/2133_64.aac
-#EXTINF:-1,Chicago Hits
-http://2.mystreaming.net/er-app/chicagohits/icecast.audio
-#EXTINF:-1,Creedence Clearwater
-http://streaming.exclusive.radio/er/creedence/icecast.audio
-#EXTINF:-1,Eagles Hits
-http://2.mystreaming.net/er-app/eagleshits/icecast.audio
-#EXTINF:-1,ABBA Hits
-http://2.mystreaming.net/er-app/abbahits/icecast.audio
-#EXTINF:-1,Oldies 104
-http://das-edge12-live365-dal02.cdnstream.com/a27719
+#EXTINF:-1,Engelbert Humperdinck
+http://streaming.exclusive.radio/er/engelberthumperdinck/icecast.audio
+#EXTINF:-1,Dean Martin
+http://streaming.exclusive.radio/er/deanmartin/icecast.audio
+#EXTINF:-1,Bing Crosby
+http://streaming.exclusive.radio/er/bingcrosby/icecast.audio
+#EXTINF:-1,Andy Williams
+http://streaming.exclusive.radio/er/andywilliams/icecast.audio
+#EXTINF:-1,Perry Como
+http://streaming.exclusive.radio/er/perrycomo/icecast.audio
+#EXTINF:-1,Frank Sinatra
+http://streaming.exclusive.radio/er/franksinatra/icecast.audio
+#EXTINF:-1,Tony Bennett
+http://streaming.exclusive.radio/er/tonybennett/icecast.audio
+#EXTINF:-1,Christmas Carols
+http://streaming.exclusive.radio/er/christmascarols/icecast.audio
+#EXTINF:-1,181.FM – Christmas Classics
+https://listen.181fm.com/181-xtraditional_128k.mp3
