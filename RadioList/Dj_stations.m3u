@@ -1,0 +1,77 @@
+#EXTM3U
+#EXTINF:-1,Cat Stevens
+http://streaming.exclusive.radio/er/catstevens/icecast.audio
+#EXTINF:-1,Positively 70s
+https://streaming.positivity.radio/pr-app/posi70s/icecast.audio
+#EXTINF:-1,Real Oldies Radio
+https://ais-edge106-live365-dal02.cdnstream.com/a67594
+#EXTINF:-1,Classic Rock Florida
+https://ais-edge106-live365-dal02.cdnstream.com/a06375
+#EXTINF:-1,Peaceful Piano
+https://peacefulpiano.stream.publicradio.org/peacefulpiano.aac
+#EXTINF:-1,Whisperings: Solo Piano Radio
+https://ais-edge101-live365-dal02.cdnstream.com/a48935
+#EXTINF:-1,Aerosmith
+http://streaming.exclusive.radio/er/aerosmith/icecast.audio
+#EXTINF:-1,Andy Williams
+http://streaming.exclusive.radio/er/andywilliams/icecast.audio
+#EXTINF:-1,Backstreet Boys
+http://streaming.exclusive.radio/er/backstreetboys/icecast.audio
+#EXTINF:-1,Barry Manilow
+http://streaming.exclusive.radio/er/barrymanilow/icecast.audio
+#EXTINF:-1,Bing Crosby
+http://streaming.exclusive.radio/er/bingcrosby/icecast.audio
+#EXTINF:-1,Bob Seger
+http://streaming.exclusive.radio/er/bobseger/icecast.audio
+#EXTINF:-1,Bon Jovi
+http://streaming.exclusive.radio/er/bonjovi/icecast.audio
+#EXTINF:-1,Bon Jovi Hits
+https://2.mystreaming.net/er-app/bonjovihits/icecast.audio
+#EXTINF:-1,Boston
+http://streaming.exclusive.radio/er/boston/icecast.audio
+#EXTINF:-1,Bread
+http://streaming.exclusive.radio/er/bread/icecast.audio
+#EXTINF:-1,Dean Martin
+http://streaming.exclusive.radio/er/deanmartin/icecast.audio
+#EXTINF:-1,Elton John
+http://streaming.exclusive.radio/er/eltonjohn/icecast.audio
+#EXTINF:-1,Elton John Hits
+https://2.mystreaming.net/er-app/eltonjohnhits/icecast.audio
+#EXTINF:-1,Fleetwood Mac
+http://streaming.exclusive.radio/er/fleetwoodmac/icecast.audio
+#EXTINF:-1,Fleetwood Mac Hits
+https://2.mystreaming.net/er-app/fleetwoodmachits/icecast.audio
+#EXTINF:-1,Frank Sinatra
+http://streaming.exclusive.radio/er/franksinatra/icecast.audio
+#EXTINF:-1,Michael Jackson
+http://streaming.exclusive.radio/er/michaeljackson/icecast.audio
+#EXTINF:-1,Jackson Hits
+https://2.mystreaming.net/er-app/michaeljacksonhits/icecast.audio
+#EXTINF:-1,One Direction
+http://streaming.exclusive.radio/er/onedirection/icecast.audio
+#EXTINF:-1,Perry Como
+http://streaming.exclusive.radio/er/perrycomo/icecast.audio
+#EXTINF:-1,Peter Frampton
+http://streaming.exclusive.radio/er/peterframpton/icecast.audio
+#EXTINF:-1,The Allman Brothers Band
+http://streaming.exclusive.radio/er/allmanbrothers/icecast.audio
+#EXTINF:-1,The Bee Gees
+http://streaming.exclusive.radio/er/beegees/icecast.audio
+#EXTINF:-1,The Bee Gees Hits
+https://nl4.mystreaming.net/er-app/thebeegeeshits/icecast.audio
+#EXTINF:-1,The Carpenters
+http://streaming.exclusive.radio/er/carpenters/icecast.audio
+#EXTINF:-1,The Carpenters Hits
+https://2.mystreaming.net/er-app/carpentershits/icecast.audio
+#EXTINF:-1,The Temptations
+http://streaming.exclusive.radio/er/thetemptations/icecast.audio
+#EXTINF:-1,Tom Jones
+http://streaming.exclusive.radio/er/tomjones/icecast.audio
+#EXTINF:-1,Tom Jones Hits
+http://streaming.exclusive.radio/er/tomjoneshits/icecast.audio
+#EXTINF:-1,Tony Bennett
+http://streaming.exclusive.radio/er/tonybennett/icecast.audio
+#EXTINF:-1,Whitney Houston
+http://streaming.exclusive.radio/er/whitneyhouston/icecast.audio
+#EXTINF:-1,181.FM  Christmas Classics
+https://listen.181fm.com/181-xtraditional_128k.mp3
