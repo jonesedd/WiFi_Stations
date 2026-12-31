@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1,Cool Oldies Channel
 https://das-edge11-live365-dal03.cdnstream.com/a49595
-#EXTINF:-1,181fm Cool Oldies Channel
+#EXTINF:-1,181fm Cool Oldies
 https://listen.181fm.com/181-goodtime_128k.mp3
 #EXTINF:-1,True Oldies
 http://ais-sa5.cdnstream1.com/2133_64.aac
@@ -15,5 +15,3 @@ http://2.mystreaming.net/er-app/eagleshits/icecast.audio
 http://2.mystreaming.net/er-app/abbahits/icecast.audio
 #EXTINF:-1,Oldies 104
 http://das-edge12-live365-dal02.cdnstream.com/a27719
-#EXTINF:-1,181fm Goodtime
-https://listen.181fm.com/181-goodtime_128k.mp3
